@@ -1,4 +1,4 @@
-# Dynamic Styling for CyFHIR using Neo4j .grass file
+# Dynamic Styling for CyFHIR using Neo4j .grass File
 
 The code below helps do the impossible: Dynamically Style Neo4j browser renderings! I've only tested it in google chrome and I'm pretty sure that is the only place it will work. 
 
@@ -108,5 +108,6 @@ function style() {
 copy(style())
 ```
 
-Outcome of this specific script:
+Outcome of this CyFHIR specific script:
+
 <a href="https://ibb.co/V2vJrsn"><img src="https://i.ibb.co/syFbkZx/graph.png" alt="graph" border="0"></a><br /><a target='_blank' href='https://statewideinventory.org/bmw-0-60-times'></a><br />
