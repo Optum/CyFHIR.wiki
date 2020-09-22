@@ -107,3 +107,6 @@ function style() {
 
 copy(style())
 ```
+
+Outcome of this specific script:
+<a href="https://ibb.co/V2vJrsn"><img src="https://i.ibb.co/syFbkZx/graph.png" alt="graph" border="0"></a><br /><a target='_blank' href='https://statewideinventory.org/bmw-0-60-times'></a><br />
